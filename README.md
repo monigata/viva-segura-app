@@ -47,13 +47,13 @@ O aplicativo chama endpoints da API para autenticação, cadastro, localização
 
 ## 📲 Capturas de tela
 
-### Perfil de usuária 
+### Perfil de Usuária 💜
 
 | Início | Mural de notícias | Mapa |
 |---|---|---|
 | ![Tela inicial da usuária](docs/screenshots/home-woman.png) | ![Mural de notícias](docs/screenshots/newsboard-woman.png) | ![Mapa do aplicativo](docs/screenshots/map-woman.png) |
 
-### Perfil de guardião 
+### Perfil de Guardião 💚
 
 | Início | Acompanhar rota | Central de alertas |
 |---|---|---|
